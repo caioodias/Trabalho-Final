@@ -1,0 +1,50 @@
+label {
+    display: block;
+    margin-top: 10px;
+}
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+canvas {
+    max-width: 300px;
+    max-height: 300px;
+    margin: 20px auto;
+}
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.quadro {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.coluna {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    flex: 1;
+    min-height: 300px;
+}
+
+.coluna h3 {
+    text-align: center;
+    color: #333;
+}
+.cartao {
+    background-color: #f1f1f1;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border-left: 4px solid blue;
+}
